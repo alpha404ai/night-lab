@@ -43,4 +43,4 @@ That is the real result. The best idea of the night looked like a fortune on the
 
 The loop comes from [karpathy/autoresearch](https://github.com/karpathy/autoresearch). There it trains AI models, here it tests a trading idea.
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
